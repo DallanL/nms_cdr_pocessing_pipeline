@@ -1,0 +1,13 @@
+.env
+.git/
+.venv/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+ssh_keys/
+test_billing_drop/
+example_api.md
+example_process.py
+program.md
+project_plan.md

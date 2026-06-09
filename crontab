@@ -1,0 +1,4 @@
+*/5 * * * * flock -n /tmp/fetch.lock python3 /app/fetch.py
+*/15 * * * * flock -n /tmp/process.lock python3 /app/process.py
+5,20,35,50 * * * * flock -n /tmp/deliver.lock python3 /app/deliver.py
+0 6 * * * flock -n /tmp/report.lock python3 /app/report.py

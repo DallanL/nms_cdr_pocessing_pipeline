@@ -1,0 +1,11 @@
+.env
+.venv/
+.mypy_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+id_ed25519
+ssh_keys/
+delivery_queue
+delivery_queue/*
+test_billing_drop/

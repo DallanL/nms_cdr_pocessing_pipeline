@@ -38,7 +38,7 @@ def send_report(
     pending_count: int,
     queued_files: int,
 ) -> None:
-    action_required = error_count > 0 or pending_count > 0 or queued_files > 0
+    action_required = error_count > 0 or pending_count > 0 or queued_files > 1
     subject_prefix = "[ACTION REQUIRED] " if action_required else ""
     subject = f"{subject_prefix}CDR ETL Daily Digest"
     body = "\n".join(
